@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "695658380157",
+    "project_id": "ramos-student-app",
+    "storage_bucket": "ramos-student-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695658380157:android:3472bc3afb0ffb1ed2ea14",
+        "android_client_info": {
+          "package_name": "com.example.integrated_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJdqTwPug4FE9CYTGET0t3pmuJXJFl5Xs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
