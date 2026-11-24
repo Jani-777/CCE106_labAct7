@@ -56,7 +56,6 @@ class DefaultFirebaseOptions {
     projectId: 'ramos-student-app',
     storageBucket: 'ramos-student-app.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCClJEhoDMi1h2I6pSpUow0ctXMpg9gky4',
     appId: '1:695658380157:ios:ad122a8671a0c191d2ea14',
@@ -65,7 +64,6 @@ class DefaultFirebaseOptions {
     storageBucket: 'ramos-student-app.firebasestorage.app',
     iosBundleId: 'com.example.integratedApp',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyCClJEhoDMi1h2I6pSpUow0ctXMpg9gky4',
     appId: '1:695658380157:ios:ad122a8671a0c191d2ea14',
